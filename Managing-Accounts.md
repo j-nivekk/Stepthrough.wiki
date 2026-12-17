@@ -13,7 +13,9 @@ Administrators look after accounts in the admin panel: open the menu with your n
 - **Forgotten passwords.** Give the person a new link (**reset link** on their row). It works for 3 days, and
   earlier links stop working.
 - **Deletion dates.** From an account's deletion date, the account and the projects only it owns are deleted.
-  People see a notice in the month before. Accounts without a date are kept until an administrator deletes them.
+  People see a notice in the month before. Accounts without a date are kept until an administrator deletes them. A
+  project with editors is not deleted but goes to the editor who joined it first; see
+  [Sharing a project](Sharing-a-Project).
 - **Shared and visitor accounts.** The `shared` tag makes an account for a group that works under one login. The
   `visitor` tag makes a shared account for people from elsewhere, with limits: each of its projects is deleted a set
   time after it was made (72 hours by default), its uploads and what it keeps are capped, and every page of its
@@ -63,8 +65,10 @@ The changes are kept in the database and outlast restarts; each says when it dif
   projects: videos, analysed, reviewed (no undecided steps), described (every accepted step has a title or notes),
   pathway figure and exported, with the date each was reached, the share done where it is not, and the accounts that
   need a look (not started, no change for a week, or a failed analysis not run again). Whether the pathway figure
-  counts toward done is a switch, for courses that do not ask for one. It is read from the projects themselves, so it
-  covers a whole course whatever the keeping time, and can be downloaded as CSV.
+  counts toward done is a switch, for courses that do not ask for one. A [shared project](Sharing-a-Project)
+  counts for its owners only, so someone who joined one and has no project of their own shows as not started. It is
+  read from the projects themselves, so it covers a whole course whatever the keeping time, and can be downloaded as
+  CSV.
 - **Usage.** Under **usage** in the admin panel, administrators see how Stepthrough is used, for today, the last 7 or
   14 days, 4 or 8 weeks, everything kept, or any dates, in their own time zone: how many people are in the app at each
   hour of the day and on each day, logins, analyses (how long they took and waited), decisions, pathway corrections,

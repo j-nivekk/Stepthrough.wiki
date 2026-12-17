@@ -22,6 +22,7 @@ on that computer. Nothing is uploaded anywhere.
 - [Text recognition (OCR)](Text-Recognition) — reading, inspecting, searching and exporting screen text (including PAGE XML)
 - [Pathways](Pathways) — reading, correcting, dragging, phases, optional detours, manual returns and SVG/PNG figures
 - [Exports and project files](Exports-and-Project-Files) — ZIP export layout (`steps.csv`, `steps.json`, `pathway.json`, `images/page`) and portable `.stepthrough.zip` project files
+- [Sharing a project](Sharing-a-Project) — working together in one project from several accounts, with a pairing code or link
 - [Troubleshooting](Troubleshooting) — common symptoms and how to fix them
 
 ### Research & teaching
@@ -34,6 +35,7 @@ on that computer. Nothing is uploaded anywhere.
 - [Server deployment (Docker)](Server-Deployment-Docker) — Docker Compose, nginx/HTTPS, upgrades, backups and server-side OCR
 - [Server deployment (without Docker)](Server-Deployment-Without-Docker) — running from source with `systemd`, upgrading and how it compares to Docker
 - [Managing accounts](Managing-Accounts) — admin panel, CSV bulk import, password links, server settings, progress, usage and traffic reports
+- [Signing in with 4CAT accounts](Signing-In-with-4CAT-Accounts) — letting people log in with the name and password they use for 4CAT
 
 ### Reference & evaluation
 
