@@ -16,7 +16,8 @@ export is made from the task as it stands, so Stepthrough keeps only the latest 
 You can also download two single files on request without replacing a run's latest export:
 
 - **codebook** (`‹project›-coding-scheme.csv`): from **download codebook** in the coding scheme window, a run's
-  **export** submenu, or `/export codebook`. Its `steps` column counts tagged steps across the whole project.
+  **export** submenu, or `/export codebook`. Its `steps` column counts tagged steps across the whole project. A downloaded
+  codebook can also be imported into another project (see [Importing a codebook](Reviewing-Steps#importing-a-codebook)).
 - **pathway tables** (`‹recording›-pathway-tables.zip`, with `screens.csv`, `moves.csv`, `phases.csv`,
   `columns.csv` and `README.txt`): from **tables** beside **svg** and **png** in the pathway, a run's **export**
   submenu, or `/export pathway csv` (`/export csv`).
@@ -30,7 +31,7 @@ You can also download two single files on request without replacing a run's late
 | pathway tables | `screens.csv` (one row per visit to a screen), `moves.csv` (one row per move between screens, in time order), `phases.csv` (one row per named phase stretch, or header only without phases) |
 | screenshots | `images/` with one PNG screenshot per step |
 | text on the screens | OCR text in the text columns (`ocr_text`, `text_state`, and in `steps.json` `text_lines` and `text_page_xml`), and `images/page/*.xml` PAGE XML files |
-| json for scripts | `steps.json` (the same data, with settings, coding scheme and field notes) and `pathway.json` (screens, visits, moves and phases) |
+| data for scripts | `steps.json` (the same data, with settings, coding scheme and field notes) and `pathway.json` (screens, visits, moves and phases) |
 
 The shape of `steps.csv` and `steps.json` never depends on what you tick. Leaving out the screenshots leaves
 `image_path` empty (`null` in JSON) while keeping `export_filename`. Leaving out text on the screens keeps the text
@@ -64,7 +65,7 @@ dimensions, right after the notes: `tags_type_of_post` for a dimension called *t
 dimension are separated by a semicolon and a space (`reel; advert`). An empty cell means the step has no tag of that
 dimension: not coded yet, or nothing fitted, so make a tag such as *none* if your study needs to tell those apart.
 The columns are named after the full dimension names, so renaming a dimension renames its column in the next export
-(a short name does not change the CSV column). In `steps.json`, each step has its `tags` by dimension, and
+(a shorthand does not change the CSV column). In `steps.json`, each step has its `tags` by dimension, and
 `coding_scheme` has the whole scheme with each dimension's `short_name` and descriptions.
 
 How the tables join together:

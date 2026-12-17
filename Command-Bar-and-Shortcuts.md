@@ -89,8 +89,8 @@ Several verbs also accept shorter or alternative verb words: `/go`, `/goto` or `
 | `/filter steps` | - | `‹filter›` | filter which steps show: `all`, `pending`, `accepted`, or `rejected` (also `/filter all`, etc.) | steps |
 | `/filter runs` | - | `‹filter›` | filter which runs show in the tasks list: `all`, `active`, `completed`, or `failed` (also `/filter tasks`, `/filter active`, etc.) | analysis page |
 | `/note` | - | `‹text›` | set the annotation note on the active step (or selected box or step in the pathway) | steps or pathway |
-| `/tag` | - | `[‹tag›]` | give a tag to the selected steps, or to the active one (prefix with the dimension's short name or full name, as `finished: yes`); omit the tag to open the tag list | steps |
-| `/untag` | - | `‹tag›` | take a tag off the selected steps, or off the active one (accepts the dimension's short name or full name as a prefix) | steps |
+| `/tag` | - | `[‹tag›]` | give a tag to the selected steps, or to the active one (prefix with the dimension's shorthand or full name, as `finished: yes`); omit the tag to open the tag list | steps |
+| `/untag` | - | `‹tag›` | take a tag off the selected steps, or off the active one (accepts the dimension's shorthand or full name as a prefix) | steps |
 | `/popup` | - | `[‹on or off›]` | mark or unmark the active or selected steps as a pop-up (omit to toggle) | steps or pathway |
 | `/stack` | - | `‹step, screen or auto›` | stack the active step with an earlier step or screen, `auto` for automatic stacking, or `together` for two or more selected boxes in the pathway | steps or pathway |
 | `/unstack` | - | `[‹all or visits›]` | give the active step a screen of its own; in the pathway also `all` (every step in the box) or `visits` (split by visit) | steps or pathway |
@@ -163,13 +163,15 @@ Several verbs also accept shorter or alternative verb words: `/go`, `/goto` or `
 | `/compare runs` | - | - | compare two finished runs of the selected video side by side | analysis page (2+ finished runs) |
 | `/new project` | - | `[‹name›]` | create a new project with the given name, or open the new-project dialog | everywhere |
 | `/new dimension` | - | `‹name›` | add a dimension to the coding scheme | in an open project |
-| `/new tag` | - | `‹dimension›: ‹name›` | add a tag to a dimension of the coding scheme (prefix with the dimension's full name or short name) | in an open project |
+| `/new tag` | - | `‹dimension›: ‹name›` | add a tag to a dimension of the coding scheme (prefix with the dimension's full name or shorthand) | in an open project |
 | `/new phase` | - | `[‹name›]` | create a phase from the selected boxes or steps, or open the phases panel | pathway (with accepted steps) |
 | `/new step` | - | - | add a manual step at the current moment of the video | while a video preview is open |
 | `/import videos` | - | - | choose video files to add to this project | in an open project |
+| `/import codebook` | - | - | open the CSV codebook import view for this project (also `/import coding scheme`) | in an open project |
 | `/import project` | - | - | choose a `.stepthrough.zip` project file to import | everywhere |
 | `/export steps` | `/w` | `‹accepted, all or choose›` | download the steps of the open run as a ZIP (`accepted` or `all`), or open the export menu (`choose`); also `/export accepted`, `/export all`, `/export choose` | analysis page (finished run) |
 | `/export codebook` | - | - | download the project's coding scheme as a CSV (also `/export coding scheme`) | in an open project with dimensions |
+| `/export template` | - | - | download a starter CSV codebook template (also `/export codebook template`) | everywhere |
 | `/export pathway` | - | `‹png, svg or csv›` | download the pathway figure (`png` or `svg`, in the pathway) or pathway tables (`csv`, in steps or pathway); also `/export figure`, `/export png`, `/export svg`, `/export csv` | finished run (`png` and `svg` in the pathway) |
 | `/export runs` | - | `‹selected, video or completed›` | download ZIP exports for `selected` runs, this `video`, or all `completed` runs (also `/export tasks`) | analysis page (with finished runs) |
 | `/export project` | - | `[‹project name›]` | download a `.stepthrough.zip` file with the project's videos and runs (omit for the open project) | everywhere (with projects) |
@@ -278,3 +280,7 @@ Old command names from earlier versions still work: typing one expands it to its
 | `k` | add a step at this moment of the video |
 | `⌘Z` / `Ctrl+Z` | undo the last change in the pathway |
 | `Esc` | clear the selection, or close |
+
+With the mouse or a finger, **projects** and **analysis** at the top open a menu. Press and hold one of them to go to that
+page straight away: a line grows under the word, and the page opens when the line is as long as the word. Letting go
+earlier opens the menu as usual.
